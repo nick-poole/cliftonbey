@@ -146,6 +146,17 @@ Pushes to the main branch auto-deploy via Netlify. The `netlify.toml` config han
 
 ## Recent Updates
 
+### Membership pricing corrections (December 17, 2026)
+
+Content-only corrections; no design, layout, or component changes.
+
+- **Bronze is $105/month** (was $125) and no longer includes a Maintenance Lineup: two Signature Haircuts monthly with priority booking. Silver $165, Gold $215, Youth $160, Father & Son $180, and Family $280 are unchanged, as are the terms.
+- **`/services` comparison table:** the "Maintenance Lineup per month" row is removed (no level includes one), leaving Signature Haircuts per month, Priority booking, and Monthly price. The Priority booking check icons are now `aria-hidden` with visually hidden "Included" text, so the cells have a text value for screen readers. The à-la-carte Shape Up (Line Up) at $25 is untouched.
+- **Family Grooming Plan:** "$10 savings per youth" is now "$20 savings per youth" (two Youth Memberships are $320 against $280).
+- **Membership article** (`/blog/is-a-barbershop-membership-worth-it`): the Maintenance Lineups row is removed; Bronze's à-la-carte cost is $120 (two $60 Signature Cuts) against $105, so Bronze saves $15/mo, $180/yr. Silver ($15/mo, $180/yr) and Gold ($25/mo, $300/yr) unchanged. The $25 Shape Up reference is dropped from the intro sentence and table caption, and the sentence under the table now reads "All three levels include priority booking." `dateModified` is 2026-12-17.
+- **Schema:** the `/services` Bronze `Offer` price and `UnitPriceSpecification` are 105.00 and its description no longer mentions the lineup, matching the visible text.
+- **Sitemap:** `lastmod` for `/services` and the membership article is 2026-12-17.
+
 ### December article — Professional Barbering Beyond the Shop (December 5, 2026)
 
 **New blog post — Professional Barbering Beyond the Shop: A Year of Purpose, Progress, and Service (`/blog/private-mobile-barber-service`).** Clifton's year-end essay for The Tonsorial Journal: a look back at the 2026 "Foundation of Grooming" series and the introduction of the Private Mobile Service (individual, family, wedding, and private group grooming at a client's home or another approved indoor location). Published in his voice with his sentences unedited; some of his one-line paragraphs were grouped for the web. The journal masthead lines ("The Tonsorial Journal | December 2026", "2026 Editorial Theme") are not printed, as in earlier months. The headline is the H1 and schema `headline`; the title tag is "Mobile Barber in Owings Mills: Barbering Beyond the Shop" (56), aimed at the **mobile barber Owings Mills / in-home haircut / wedding barber for groomsmen** cluster in the meta description (158) and `keywords`. No keyword-volume data backs that choice. Byline date is December 5, the series' fifth-of-the-month cadence.
