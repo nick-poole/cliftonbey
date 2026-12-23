@@ -1797,11 +1797,7 @@ img {
 	background: var(--persian-red);
 	color: var(--white-color);
 	margin-top: 1rem;
-}
-
-/* Sign-off line under the callout button (January 2027 post) */
-.blog__callout .blog__callout-signoff {
-	margin: 1.5rem 0 0;
+	text-align: center; /* a label that wraps on phones stays centred in the left-aligned variant */
 }
 
 .blog__callout .button:hover {
