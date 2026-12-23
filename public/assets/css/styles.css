@@ -1466,6 +1466,16 @@ img {
 	object-position: 50% 50%;
 }
 
+/* Psychology-of-grooming post (January 2027). Same real-<img> hero pattern as .blog__hero-9. */
+.blog__hero-14 {
+	height: 500px;
+	background-color: var(--prussian-blue);
+}
+
+.blog__hero-14 > img {
+	object-position: 62% 35%;
+}
+
 /* Client photo gallery: 2 up on phones, 3 up from 768px. Uniform 4:5 tiles. */
 /* Selectors repeat .article__section to outrank the article list rules (dash marker, li padding). */
 .blog-post .article__section .cut-gallery {
@@ -1787,6 +1797,7 @@ img {
 	background: var(--persian-red);
 	color: var(--white-color);
 	margin-top: 1rem;
+	text-align: center; /* a label that wraps on phones stays centred in the left-aligned variant */
 }
 
 .blog__callout .button:hover {
@@ -3377,7 +3388,8 @@ ol li::before {
 	.blog__hero-10,
 	.blog__hero-11,
 	.blog__hero-12,
-	.blog__hero-13 {
+	.blog__hero-13,
+	.blog__hero-14 {
 		height: 500px;
 	}
 }
