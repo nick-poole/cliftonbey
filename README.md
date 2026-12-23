@@ -23,6 +23,7 @@ Personal barbershop website for Clifton "Al-Hakeem" Bey — Master Barber in Owi
 | Book | `/book` | Booking landing page; also the site's canonical directions at `/book#getting-here` (parking, Metro, map) — every Book CTA links straight to the hosted Booksy page (`https://alhakeemstonsorial.booksy.com`, new tab) |
 | Black-Owned Barbershop | `/black-barbershop-owings-mills` | Landing page for "Black-owned barbershop" searches in Owings Mills: client gallery, first-visit pricing, directions, FAQ, BuyBlack.org badge |
 | Blog | `/blog` | Blog landing page |
+| Blog Post | `/blog/psychology-of-grooming` | Article: The Psychology of Grooming: How Personal Standards Shape Identity (January 5, 2027) |
 | Blog Post | `/blog/private-mobile-barber-service` | Article: Professional Barbering Beyond the Shop: A Year of Purpose, Progress, and Service (December 5, 2026) |
 | Blog Post | `/blog/consistent-grooming-routine` | Article: Why Consistent Grooming Is the Secret to Always Looking Sharp (November 5, 2026) |
 | Blog Post | `/blog/private-barber-suite-vs-barbershop` | Article: The Barbershop as a Safe Space: Why It Still Matters (October 5, 2026) |
@@ -54,6 +55,7 @@ Personal barbershop website for Clifton "Al-Hakeem" Bey — Master Barber in Owi
 - The safe-space article (`/blog/private-barber-suite-vs-barbershop`) links out to six sibling posts (haircut cost, membership, father-son, modern barbershop, professional grooming) plus the about, services, cranial-prosthesis, and book pages, and receives inbound links from the haircut-cost and modern-barbershop posts
 - The consistent-grooming article (`/blog/consistent-grooming-routine`) links out to seven sibling posts (fades, how-often, beard maintenance, membership, professional grooming, father-son, haircut cost) plus the about, services, and book pages, and receives inbound links from the how-often, membership, and professional-grooming posts
 - The year-end / mobile-service article (`/blog/private-mobile-barber-service`) links out to all eleven earlier 2026 posts through its year index, plus the about, services, and book pages; its CTA button goes to the Booksy page in a new tab
+- The psychology-of-grooming article (`/blog/psychology-of-grooming`), the first of the 2027 "Identity, Leadership & Legacy" series, links out to eleven sibling posts (all but the membership post) plus the about, services, and book pages, and receives inbound links from the December, November, and professional-grooming posts; its CTA button goes to the Booksy page in a new tab
 - Black-owned barbershop landing page linked from every footer ("Black-Owned Barbershop" in the Company list, which replaced the old "Your Local Barber" link to `/#local`), the homepage Areas Served paragraph, the About bio, and contextual links across the site
 - Directions live in one place, the **Getting Here** section on `/book` (`id="getting-here"`). Everything else links to it: the footer address on every page, a one-line note under the homepage contact cards, the services location FAQ address, the Book page's Location card, the Black-owned page, and a line in the closing callout of every blog post. Update parking or Metro facts there and nowhere else.
 - Google Maps embed for business location
@@ -79,6 +81,7 @@ public/
 │       ├── main.js
 │       └── swiper-bundle.min.js
 ├── blog/
+│   ├── psychology-of-grooming.html
 │   ├── private-mobile-barber-service.html
 │   ├── consistent-grooming-routine.html
 │   ├── private-barber-suite-vs-barbershop.html
@@ -126,7 +129,7 @@ Rules that follow from it:
 
 - **No "we" or "our" for the business.** "We" is fine when it means people in general ("the decisions we make") or barber and client together ("together, we'll find the style"), and when it is Clifton speaking for barbers as a group in his own essays ("that's not our role").
 - **Third-person pages don't narrate authorship.** Link to a blog post with what the reader gets ("read why, in his own words"), not "Clifton has written about...".
-- **His own words stay his.** Clifton's essays (September, October, November, and December 2026) are published with his sentences unedited; quotes of them elsewhere are verbatim.
+- **His own words stay his.** Clifton's essays (September, October, November, and December 2026, and January 2027) are published with his sentences unedited; quotes of them elsewhere are verbatim.
 
 ## Local Development
 
@@ -145,6 +148,20 @@ Pushes to the main branch auto-deploy via Netlify. The `netlify.toml` config han
 - Redirects
 
 ## Recent Updates
+
+### January article — The Psychology of Grooming (January 5, 2027)
+
+**New blog post — The Psychology of Grooming: How Personal Standards Shape Identity (`/blog/psychology-of-grooming`).** Clifton's January essay for The Tonsorial Journal and the first article of the 2027 annual theme, **Identity, Leadership & Legacy**. Published in his voice with his sentences unedited and his paragraphing kept as sent. The headline is the H1 and schema `headline` (65 characters). Because this article introduces the theme, his masthead line is printed as the deck under the H1 ("2027 Annual Theme: Identity, Leadership & Legacy"); "The Tonsorial Journal | January 2027" is not printed, as in earlier months. The title tag is "The Psychology of Grooming: Identity, Confidence & Respect" (58), aimed at the **psychology of grooming / grooming and identity / does grooming improve confidence / confidence vs. validation** cluster in the meta description (159) and `keywords`. No keyword-volume data backs that choice; a look at the live results showed lifestyle and media sites answering these queries with opinion pieces, so a first-person practitioner essay with a direct answer and an FAQ is a reasonable fit. Byline date is January 5, the scheduled publication date.
+
+- **Bold emphasis is the editor's.** Clifton's text arrived without formatting. Five lines are bold: the theme name where he introduces it, "The standard we maintain outwardly should be supported by the work we are doing inwardly.", "The greatest responsibility is not simply to recognize a standard, but to work toward living it.", the four-sentence close ("Identity gives direction to our standards..."), and his sign-off "Respect the craft. Value the relationship. Maintain the standard."
+- **Editor copy, visibly separate from his prose:** a "Quick answer" `.chart-card` after the back link (a bold one-sentence answer and three conditions, snippet target for "how does grooming affect identity"); a "Validation vs. Confidence at a Glance" table under his confidence section; and a "What Professional Grooming Can and Cannot Do" table under his respect section (identity, well-being, confidence, respect). Every cell restates one of his sentences; nothing is added, and no claim about mental health goes beyond his own "not a substitute for mental health care".
+- **FAQ:** his five questions and answers, verbatim, mirrored word for word in the `FAQPage` JSON-LD.
+- **CTA:** his "Make Your Personal Standards Intentional" callout. The "Explore Professional Grooming Services" button links straight to the Booksy profile, `https://alhakeemstonsorial.booksy.com`, in a new tab, as he asked. His sign-off line sits under the button (new `.blog__callout-signoff` rule). The site-standard directions line to `/book#getting-here` is back above the button; it was dropped from December's callout only to keep that post on the mobile service. Remove it if he prefers.
+- **Cross-links on his words:** "the foundation of professional grooming" → the December post's year index; "proper maintenance" → beard post; "the value of professional barbering" → haircut-cost post; "the relationships developed behind the chair" → safe-space post; "the role consistent grooming plays in everyday life" → November post; "a wedding" → December post; "an important business meeting" → professional-grooming post; "my decades as a professional barber" → about; "The time spent in the barber's chair" → modern-barbershop post; "Children observe the habits of their parents." → father-son post; "a Master Barber" → master-barber post; "informed grooming decisions" → fades post; in the callout, "professional barbering" → `/services` and "establishing a new grooming routine" → how-often post. The membership post is the only sibling not linked. **Inbound:** the December post ("As we look toward 2027"), the November post ("a standard that belongs to you"), and the professional-grooming post ("how you perceive yourself") now link to it, with their `dateModified` set to 2027-01-05.
+- **Hero:** `barber-chair-framed-mirror` (the back of an empty barber chair facing an ornate framed mirror, for his line that these questions "cannot be answered by looking into a mirror alone"), processed from `stock-imagery/yearone-Xw1NnubpdPY-unsplash.jpg` per `stock-imagery/README.md`: 2400×1260 hero (89 KB) and 1200×630 social image (24 KB), crop centre `0.5 0.17`. No people or branding in frame. Uses a new `.blog__hero-14` rule, so the `styles.css` / `main.js` cache-bust string is now `?v=20270105` across all HTML files.
+- **Housekeeping:** added to the blog index grid (newest card), the `Blog` schema `blogPost` list, and `sitemap.xml` (every `lastmod` set to 2027-01-05, since the cache-bust touched every page). Tags: Identity, Personal Standards. **Merge on January 5**: the byline, schema dates, and sitemap all carry that date.
+- **Not changed:** the footer still reads "2026 © Al-Hakeem's Enterprises LLC" on every page. It will want updating to 2027 at or after this publication.
+- **Validation:** `html-validate` clean on the new post, the blog index, and the three edited posts; every JSON-LD block on the site parses and the visible FAQ matches its schema exactly; every internal link and fragment on the new post resolves; no horizontal scroll at 1400px or 390px.
 
 ### December article — Professional Barbering Beyond the Shop (December 5, 2026)
 
